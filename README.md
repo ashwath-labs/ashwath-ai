@@ -58,3 +58,5 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/engineering/gradle-go
 ## License
 
 Apache 2.0
+
+Made by [AshwathAI](https://ashwathai.online).
